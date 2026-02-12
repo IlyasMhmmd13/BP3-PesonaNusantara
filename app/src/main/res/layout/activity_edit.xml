@@ -1,0 +1,98 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#C0C0C0">
+
+    <!-- Judul -->
+    <TextView
+        android:id="@+id/txtEditWisata"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Edit Data Wisata"
+        android:textSize="22sp"
+        android:textStyle="bold"
+        android:textColor="@android:color/black"
+        android:layout_marginTop="125dp"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"/>
+
+    <!-- Nama Wisata -->
+    <EditText
+        android:id="@+id/edtNamaWisata"
+        android:layout_width="0dp"
+        android:layout_height="45dp"
+        android:hint="Nama Wisata"
+        android:textSize="13sp"
+        android:paddingStart="20dp"
+        android:background="@drawable/bg_input"
+        app:layout_constraintTop_toBottomOf="@id/txtEditWisata"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:layout_marginHorizontal="32dp"
+        android:layout_marginTop="28dp"/>
+
+    <!-- Deskripsi -->
+    <EditText
+        android:id="@+id/edtDeskripsi"
+        android:layout_width="0dp"
+        android:layout_height="100dp"
+        android:hint="Deskripsi Wisata"
+        android:textSize="13sp"
+        android:padding="16dp"
+        android:gravity="top"
+        android:inputType="textMultiLine"
+        android:background="@drawable/bg_input"
+        app:layout_constraintTop_toBottomOf="@id/edtNamaWisata"
+        app:layout_constraintStart_toStartOf="@id/edtNamaWisata"
+        app:layout_constraintEnd_toEndOf="@id/edtNamaWisata"
+        android:layout_marginTop="14dp"/>
+
+    <!-- Button Ganti Foto -->
+    <Button
+        android:id="@+id/btnGantiFoto"
+        android:layout_width="0dp"
+        android:layout_height="45dp"
+        android:text="Ganti Foto"
+        android:textAllCaps="false"
+        android:textStyle="bold"
+        android:textColor="@android:color/black"
+        android:background="@drawable/bg_input"
+        app:layout_constraintTop_toBottomOf="@id/edtDeskripsi"
+        app:layout_constraintStart_toStartOf="@id/edtNamaWisata"
+        app:layout_constraintEnd_toEndOf="@id/edtNamaWisata"
+        android:layout_marginTop="16dp"/>
+
+    <!-- Preview Foto Lama / Baru -->
+    <ImageView
+        android:id="@+id/imgPreview"
+        android:layout_width="120dp"
+        android:layout_height="120dp"
+        android:src="@android:drawable/ic_menu_gallery"
+        android:scaleType="centerCrop"
+        android:background="@drawable/bg_input"
+        app:layout_constraintTop_toBottomOf="@id/btnGantiFoto"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:layout_marginTop="16dp"/>
+
+    <!-- Button Update -->
+    <Button
+        android:id="@+id/btnUpdate"
+        android:layout_width="0dp"
+        android:layout_height="45dp"
+        android:text="Update Data"
+        android:textSize="18sp"
+        android:textAllCaps="false"
+        android:textStyle="bold"
+        android:textColor="@android:color/white"
+        android:background="@drawable/bg_button_login"
+        app:layout_constraintTop_toBottomOf="@id/imgPreview"
+        app:layout_constraintStart_toStartOf="@id/edtNamaWisata"
+        app:layout_constraintEnd_toEndOf="@id/edtNamaWisata"
+        android:layout_marginTop="24dp"/>
+
+</androidx.constraintlayout.widget.ConstraintLayout>

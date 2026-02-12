@@ -1,0 +1,101 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#EFEFEF">
+
+    <!-- ================= HEADER IMAGE ================= -->
+    <ImageView
+        android:id="@+id/imgHeader"
+        android:layout_width="0dp"
+        android:layout_height="280dp"
+        android:scaleType="centerCrop"
+        android:src="@drawable/raja_ampat"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"/>
+
+    <!-- ================= SEARCH BAR ================= -->
+    <EditText
+        android:id="@+id/etSearch"
+        android:layout_width="0dp"
+        android:layout_height="48dp"
+        android:layout_margin="16dp"
+        android:hint="Search destination"
+        style="@style/SearchBarStyle"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"/>
+
+    <!-- ================= TITLE ================= -->
+    <TextView
+        android:id="@+id/txtTitle"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Raja Ampat"
+        android:layout_marginStart="16dp"
+        android:layout_marginBottom="60dp"
+        style="@style/HeaderTitleStyle"
+        app:layout_constraintBottom_toBottomOf="@id/imgHeader"
+        app:layout_constraintStart_toStartOf="parent"/>
+
+    <!-- ================= SUBTITLE ================= -->
+    <TextView
+        android:id="@+id/txtSubtitle"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Indonesia"
+        android:textSize="14sp"
+        android:textColor="@android:color/white"
+        android:layout_marginStart="16dp"
+        android:layout_marginBottom="36dp"
+        app:layout_constraintBottom_toBottomOf="@id/imgHeader"
+        app:layout_constraintStart_toStartOf="parent"/>
+
+    <!-- ================= BUTTON ================= -->
+    <Button
+        android:id="@+id/btnDetail"
+        android:layout_width="120dp"
+        android:layout_height="40dp"
+        android:text="View detail"
+        android:layout_margin="16dp"
+        style="@style/PrimaryButtonStyle"
+        app:layout_constraintBottom_toBottomOf="@id/imgHeader"
+        app:layout_constraintEnd_toEndOf="parent"/>
+
+    <!-- ================= SECTION TITLE ================= -->
+    <TextView
+        android:id="@+id/txtPopular"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Popular Destination"
+        android:layout_margin="16dp"
+        style="@style/SectionTitleStyle"
+        app:layout_constraintTop_toBottomOf="@id/imgHeader"
+        app:layout_constraintStart_toStartOf="parent"/>
+
+    <!-- ================= RECYCLER VIEW ================= -->
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/rvDestination"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:paddingBottom="8dp"
+        app:layout_constraintTop_toBottomOf="@id/txtPopular"
+        app:layout_constraintBottom_toTopOf="@id/bottomNav"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"/>
+
+    <!-- ================= BOTTOM NAV ================= -->
+    <com.google.android.material.bottomnavigation.BottomNavigationView
+        android:id="@+id/bottomNav"
+        android:layout_width="0dp"
+        android:layout_height="60dp"
+        android:background="@android:color/white"
+        app:menu="@menu/menu_bottom"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"/>
+
+</androidx.constraintlayout.widget.ConstraintLayout>

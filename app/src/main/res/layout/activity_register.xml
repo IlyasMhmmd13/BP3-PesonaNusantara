@@ -1,0 +1,114 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#C0C0C0">
+
+    <!-- Judul -->
+    <TextView
+        android:id="@+id/txtSignup"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Sign up"
+        android:layout_marginTop="125dp"
+        android:textSize="22sp"
+        android:textStyle="bold"
+        android:textColor="@android:color/black"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintBottom_toTopOf="@id/edtFirstName"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintVertical_bias="0.25"/>
+
+    <!-- First Name -->
+    <EditText
+        android:id="@+id/edtFirstName"
+        android:layout_width="0dp"
+        android:layout_height="45dp"
+        android:hint="First Name"
+        android:textSize="13dp"
+        android:paddingStart="20dp"
+        android:background="@drawable/bg_input"
+        app:layout_constraintTop_toBottomOf="@id/txtSignup"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:layout_marginHorizontal="32dp"
+        android:layout_marginTop="28dp"/>
+
+    <!-- Last Name -->
+    <EditText
+        android:id="@+id/edtLastName"
+        android:layout_width="0dp"
+        android:layout_height="45dp"
+        android:hint="Last Name"
+        android:textSize="13dp"
+        android:paddingStart="20dp"
+        android:background="@drawable/bg_input"
+        app:layout_constraintTop_toBottomOf="@id/edtFirstName"
+        app:layout_constraintStart_toStartOf="@id/edtFirstName"
+        app:layout_constraintEnd_toEndOf="@id/edtFirstName"
+        android:layout_marginTop="14dp"/>
+
+    <!-- Email -->
+    <EditText
+        android:id="@+id/edtEmail"
+        android:layout_width="0dp"
+        android:layout_height="45dp"
+        android:hint="Mail"
+        android:textSize="13dp"
+        android:paddingStart="20dp"
+        android:background="@drawable/bg_input"
+        android:inputType="textEmailAddress"
+        app:layout_constraintTop_toBottomOf="@id/edtLastName"
+        app:layout_constraintStart_toStartOf="@id/edtFirstName"
+        app:layout_constraintEnd_toEndOf="@id/edtFirstName"
+        android:layout_marginTop="14dp"/>
+
+    <!-- Password -->
+    <EditText
+        android:id="@+id/edtPassword"
+        android:layout_width="0dp"
+        android:layout_height="45dp"
+        android:hint="Password"
+        android:textSize="13dp"
+        android:paddingStart="20dp"
+        android:background="@drawable/bg_input"
+        android:inputType="textPassword"
+        app:layout_constraintTop_toBottomOf="@id/edtEmail"
+        app:layout_constraintStart_toStartOf="@id/edtFirstName"
+        app:layout_constraintEnd_toEndOf="@id/edtFirstName"
+        android:layout_marginTop="14dp"/>
+
+    <!-- Button Sign up -->
+    <Button
+        android:id="@+id/btnSignup"
+        android:layout_width="0dp"
+        android:layout_height="45dp"
+        android:text="Sign up"
+        android:textSize="20dp"
+        android:textAlignment="center"
+        android:textAllCaps="false"
+        android:textStyle="bold"
+        android:textColor="@android:color/white"
+        android:background="@drawable/bg_button_login"
+        app:layout_constraintTop_toBottomOf="@id/edtPassword"
+        app:layout_constraintStart_toStartOf="@id/edtFirstName"
+        app:layout_constraintEnd_toEndOf="@id/edtFirstName"
+        android:layout_marginTop="24dp"/>
+
+    <!-- Bottom text -->
+    <TextView
+        android:id="@+id/txtSignin"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Already have an account? Sign in"
+        android:textSize="12sp"
+        android:textColor="#00C9A7"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:layout_marginBottom="28dp"/>
+
+</androidx.constraintlayout.widget.ConstraintLayout>

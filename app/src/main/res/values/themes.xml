@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- Theme App -->
+    <style name="Theme.AplikasiPesonaNusantara"
+        parent="Theme.Material3.DayNight.NoActionBar">
+
+        <item name="colorPrimary">@color/primary</item>
+        <item name="colorSecondary">@color/secondary</item>
+        <item name="android:windowBackground">@android:color/white</item>
+
+    </style>
+
+    <!-- Style Judul -->
+    <style name="TextTitle">
+        <item name="android:textSize">24sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textColor">@android:color/black</item>
+    </style>
+
+    <!-- Style Input -->
+    <style name="EditTextLogin">
+        <item name="android:layout_height">50dp</item>
+        <item name="android:padding">16dp</item>
+        <item name="android:background">@drawable/bg_input</item>
+        <item name="android:textColor">@android:color/black</item>
+        <item name="android:textColorHint">@color/gray</item>
+    </style>
+
+    <!-- Style Button Login -->
+    <style name="ButtonLogin">
+        <item name="android:layout_height">50dp</item>
+        <item name="android:textColor">@android:color/white</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:background">@drawable/bg_button_login</item>
+    </style>
+
+    <!-- Style Text kecil -->
+    <style name="TextSmall">
+        <item name="android:textSize">12sp</item>
+        <item name="android:textColor">@android:color/black</item>
+    </style>
+
+    <style name="Theme.WisataApp" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/primary</item>
+        <item name="colorSecondary">@color/secondary</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+    </style>
+
+    <!-- ========================= -->
+    <!-- SEARCH BAR -->
+    <!-- ========================= -->
+    <style name="SearchBarStyle">
+        <item name="android:layout_height">48dp</item>
+        <item name="android:padding">12dp</item>
+        <item name="android:background">@drawable/bg_search</item>
+        <item name="android:drawableStart">@android:drawable/ic_menu_search</item>
+        <item name="android:drawablePadding">8dp</item>
+        <item name="android:textSize">14sp</item>
+    </style>
+
+    <!-- ========================= -->
+    <!-- JUDUL HEADER -->
+    <!-- ========================= -->
+    <style name="HeaderTitleStyle">
+        <item name="android:textSize">24sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textColor">@android:color/white</item>
+    </style>
+
+    <!-- ========================= -->
+    <!-- BUTTON VIEW DETAIL -->
+    <!-- ========================= -->
+    <style name="PrimaryButtonStyle">
+        <item name="android:layout_width">120dp</item>
+        <item name="android:layout_height">40dp</item>
+        <item name="android:textAllCaps">false</item>
+        <item name="android:textColor">@android:color/white</item>
+        <item name="backgroundTint">@color/secondary</item>
+    </style>
+
+    <!-- ========================= -->
+    <!-- SECTION TITLE -->
+    <!-- ========================= -->
+    <style name="SectionTitleStyle">
+        <item name="android:textSize">16sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textColor">@android:color/black</item>
+    </style>
+
+</resources>
