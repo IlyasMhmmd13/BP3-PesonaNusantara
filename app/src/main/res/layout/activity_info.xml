@@ -1,0 +1,102 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fillViewport="true"
+    android:padding="20dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <ImageView
+            android:id="@+id/imgInfo"
+            android:layout_width="80dp"
+            android:layout_height="80dp"
+            android:layout_gravity="center"
+            android:src="@drawable/ic_info"
+            android:contentDescription="Info"
+            android:layout_marginBottom="16dp" />
+
+        <TextView
+            android:id="@+id/txtJudul"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Informasi Aplikasi"
+            android:textSize="22sp"
+            android:textStyle="bold"
+            android:gravity="center"
+            android:layout_marginBottom="12dp" />
+
+        <TextView
+            android:id="@+id/txtDeskripsi"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Aplikasi Pesona Nusantara adalah aplikasi yang menampilkan daftar destinasi wisata di Indonesia. Pengguna dapat melihat informasi singkat serta detail destinasi wisata."
+            android:textSize="16sp"
+            android:lineSpacingExtra="4dp"
+            android:layout_marginBottom="16dp" />
+
+        <TextView
+            android:id="@+id/txtVersi"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Versi: 1.0"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:layout_marginBottom="8dp" />
+
+        <TextView
+            android:id="@+id/txtDeveloper"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Developer: Muhammad Ilyas"
+            android:textSize="16sp"
+            android:layout_marginBottom="16dp" />
+
+        <!-- ========================= -->
+        <!-- KONTAK -->
+        <!-- ========================= -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Kontak"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:layout_marginBottom="10dp" />
+
+        <!-- Instagram -->
+        <TextView
+            android:id="@+id/txtInstagram"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Instagram: @muhammadilyas"
+            android:textSize="16sp"
+            android:padding="12dp"
+            android:background="@android:color/darker_gray"
+            android:layout_marginBottom="10dp" />
+
+        <!-- WhatsApp -->
+        <TextView
+            android:id="@+id/txtWhatsapp"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="WhatsApp: 08xxxxxxxxxx"
+            android:textSize="16sp"
+            android:padding="12dp"
+            android:background="@android:color/darker_gray"
+            android:layout_marginBottom="16dp" />
+
+        <TextView
+            android:id="@+id/txtCopyright"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="© 2026 Pesona Nusantara"
+            android:textSize="14sp"
+            android:gravity="center"
+            android:layout_marginTop="20dp" />
+
+    </LinearLayout>
+
+</ScrollView>

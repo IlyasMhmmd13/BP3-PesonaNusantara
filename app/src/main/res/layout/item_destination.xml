@@ -42,25 +42,6 @@
                 android:textStyle="bold"
                 android:textColor="@android:color/black" />
 
-            <!-- BUTTON EDIT -->
-            <Button
-                android:id="@+id/btnEdit"
-                android:layout_width="wrap_content"
-                android:layout_height="32dp"
-                android:text="EDIT"
-                android:textSize="12sp"
-                android:textAllCaps="false" />
-
-            <!-- BUTTON DELETE -->
-            <Button
-                android:id="@+id/btnDelete"
-                android:layout_width="wrap_content"
-                android:layout_height="32dp"
-                android:layout_marginStart="8dp"
-                android:text="DELETE"
-                android:textSize="12sp"
-                android:textAllCaps="false" />
-
         </LinearLayout>
 
     </LinearLayout>

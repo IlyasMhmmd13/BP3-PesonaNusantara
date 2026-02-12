@@ -15,60 +15,40 @@ class HomeActivity : AppCompatActivity() {
 
     private lateinit var adapter: DestinationAdapter
 
-    // 🔑 DATA ASLI
     private val destinationList = mutableListOf<Destination>()
-
-    // 🔍 DATA HASIL SEARCH
     private val filteredList = mutableListOf<Destination>()
+
+    // DATA DISIMPAN DI ARRAY / LIST
+    private val dataAwal = listOf(
+        Destination("Gunung Bromo", "Gunung terkenal di Jawa Timur", R.drawable.bromo),
+        Destination("Raja Ampat", "Surga laut di Papua", R.drawable.raja_ampat),
+        Destination("Danau Toba", "Danau vulkanik terbesar di Indonesia", R.drawable.danau_toba),
+        Destination("Candi Borobudur", "Candi Buddha terbesar di dunia", R.drawable.borobudur)
+    )
 
     companion object {
         const val REQUEST_ADD = 100
-        const val REQUEST_EDIT = 101
     }
 
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
         setContentView(R.layout.activity_home)
 
-        // Contoh data awal
-        destinationList.add(
-            Destination(
-                name = "Gunung Bromo",
-                description = "Gunung terkenal di Jawa Timur",
-                imageResId = R.drawable.bromo
-            )
-        )
+        // AMBIL DATA DARI ARRAY
+        destinationList.addAll(dataAwal)
 
-        // Awal tampilkan semua data
+        // tampilkan semua data awal
         filteredList.addAll(destinationList)
 
         val recyclerView = findViewById<RecyclerView>(R.id.rvDestination)
         recyclerView.layoutManager = LinearLayoutManager(this)
 
-        adapter = DestinationAdapter(filteredList) { position ->
-            val selectedItem = filteredList[position]
-
-            // Cari index asli di destinationList
-            val realIndex = destinationList.indexOf(selectedItem)
-            if (realIndex == -1) return@DestinationAdapter
-
-            val intent = Intent(this, EditActivity::class.java)
-            intent.putExtra("position", realIndex)
-            intent.putExtra("nama", selectedItem.name)
-            intent.putExtra("deskripsi", selectedItem.description ?: "")
-
-            if (selectedItem.imageUri != null) {
-                intent.putExtra("fotoUri", selectedItem.imageUri)
-            } else {
-                intent.putExtra("foto", selectedItem.imageResId ?: R.drawable.bromo)
-            }
-
-            startActivityForResult(intent, REQUEST_EDIT)
-        }
+        // adapter (TANPA EDIT)
+        adapter = DestinationAdapter(filteredList)
 
         recyclerView.adapter = adapter
 
-        // 🔍 SEARCH (EditText)
+        // SEARCH
         val etSearch = findViewById<EditText>(R.id.etSearch)
         etSearch.addTextChangedListener(object : TextWatcher {
             override fun beforeTextChanged(s: CharSequence?, start: Int, count: Int, after: Int) {}
@@ -79,15 +59,12 @@ class HomeActivity : AppCompatActivity() {
             }
         })
 
-        // Bottom Navigation
+        // Bottom Nav
         val bottomNav = findViewById<BottomNavigationView>(R.id.bottomNav)
         bottomNav.setOnItemSelectedListener {
             when (it.itemId) {
                 R.id.menu_add -> {
-                    startActivityForResult(
-                        Intent(this, TambahActivity::class.java),
-                        REQUEST_ADD
-                    )
+                    startActivityForResult(Intent(this, InfoActivity::class.java), REQUEST_ADD)
                     true
                 }
 
@@ -101,7 +78,6 @@ class HomeActivity : AppCompatActivity() {
         }
     }
 
-    // 🔍 FUNGSI SEARCH (BEST PRACTICE)
     private fun filterDestination(keyword: String) {
         filteredList.clear()
 
@@ -122,48 +98,20 @@ class HomeActivity : AppCompatActivity() {
         adapter.notifyDataSetChanged()
     }
 
-    // 📥 RESULT ADD & EDIT
+    // RESULT ADD (TANPA EDIT)
     override fun onActivityResult(requestCode: Int, resultCode: Int, data: Intent?) {
         super.onActivityResult(requestCode, resultCode, data)
         if (resultCode != Activity.RESULT_OK || data == null) return
 
-        when (requestCode) {
+        if (requestCode == REQUEST_ADD) {
+            val newDestination = Destination(
+                name = data.getStringExtra("nama") ?: "Destinasi Baru",
+                description = data.getStringExtra("deskripsi"),
+                imageResId = data.getIntExtra("foto", R.drawable.bromo)
+            )
 
-            REQUEST_ADD -> {
-                val newDestination = Destination(
-                    name = data.getStringExtra("nama") ?: "Destinasi Baru",
-                    description = data.getStringExtra("deskripsi"),
-                    imageUri = data.getStringExtra("fotoUri"),
-                    imageResId =
-                        if (data.getStringExtra("fotoUri") == null)
-                            data.getIntExtra("foto", R.drawable.bromo)
-                        else null
-                )
-
-                destinationList.add(newDestination)
-                filterDestination("") // refresh list
-            }
-
-            REQUEST_EDIT -> {
-                val position = data.getIntExtra("position", -1)
-                if (position !in destinationList.indices) return
-
-                val destination = destinationList[position]
-                destination.name = data.getStringExtra("nama") ?: destination.name
-                destination.description = data.getStringExtra("deskripsi")
-
-                val fotoUri = data.getStringExtra("fotoUri")
-                if (fotoUri != null) {
-                    destination.imageUri = fotoUri
-                    destination.imageResId = null
-                } else {
-                    destination.imageResId =
-                        data.getIntExtra("foto", destination.imageResId ?: R.drawable.bromo)
-                    destination.imageUri = null
-                }
-
-                filterDestination("") // refresh list
-            }
+            destinationList.add(newDestination)
+            filterDestination("")
         }
     }
 }
