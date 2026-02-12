@@ -20,10 +20,22 @@ class HomeActivity : AppCompatActivity() {
 
     // DATA DISIMPAN DI ARRAY / LIST
     private val dataAwal = listOf(
-        Destination("Gunung Bromo", "Gunung terkenal di Jawa Timur", R.drawable.bromo),
-        Destination("Raja Ampat", "Surga laut di Papua", R.drawable.raja_ampat),
-        Destination("Danau Toba", "Danau vulkanik terbesar di Indonesia", R.drawable.danau_toba),
-        Destination("Candi Borobudur", "Candi Buddha terbesar di dunia", R.drawable.borobudur)
+        Destination("Gunung Bromo", "Gunung Bromo adalah gunung berapi aktif yang terkenal dengan pemandangan sunrise yang indah, lautan pasir luas, serta suasana pegunungan yang sejuk dan eksotis.\n" +
+                "\n" +
+                "        Lokasi:\n" +
+                "        Taman Nasional Bromo Tengger Semeru, Kabupaten Probolinggo / Pasuruan / Lumajang / Malang, Jawa Timur.", R.drawable.bromo),
+        Destination("Raja Ampat", "Raja Ampat merupakan surga wisata bahari Indonesia yang terkenal dengan air laut yang jernih, pulau-pulau karst yang indah, serta keanekaragaman biota laut terbaik di dunia.\n" +
+                "\n" +
+                "        Lokasi:\n" +
+                "        Kabupaten Raja Ampat, Provinsi Papua Barat Daya, Indonesia", R.drawable.raja_ampat),
+        Destination("Danau Toba", "Danau Toba adalah danau vulkanik terbesar di Indonesia yang memiliki panorama alam menakjubkan, udara sejuk, dan Pulau Samosir yang kaya akan budaya Batak.\n" +
+                "\n" +
+                "        Lokasi:\n" +
+                "        Provinsi Sumatera Utara, Indonesia.", R.drawable.danau_toba),
+        Destination("Candi Borobudur", " Candi Borobudur adalah candi Buddha terbesar di dunia yang terkenal dengan relief sejarah dan arsitektur megah. Tempat ini juga menjadi salah satu warisan budaya dunia UNESCO.\n" +
+                "\n" +
+                "        Lokasi:\n" +
+                "        Kabupaten Magelang, Provinsi Jawa Tengah, Indonesia.", R.drawable.borobudur)
     )
 
     companion object {

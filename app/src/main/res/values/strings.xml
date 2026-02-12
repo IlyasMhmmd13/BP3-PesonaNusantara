@@ -1,3 +1,26 @@
 <resources>
     <string name="app_name">Aplikasi Pesona Nusantara</string>
+    <string name="bromo">
+        Gunung Bromo adalah gunung berapi aktif yang terkenal dengan pemandangan sunrise yang indah, lautan pasir luas, serta suasana pegunungan yang sejuk dan eksotis.
+
+        Lokasi:
+        Taman Nasional Bromo Tengger Semeru, Kabupaten Probolinggo / Pasuruan / Lumajang / Malang, Jawa Timur.</string>
+    <string name="raja_ampat">
+        Raja Ampat merupakan surga wisata bahari Indonesia yang terkenal dengan air laut yang jernih, pulau-pulau karst yang indah, serta keanekaragaman biota laut terbaik di dunia.
+
+        Lokasi:
+        Kabupaten Raja Ampat, Provinsi Papua Barat Daya, Indonesia
+    </string>
+    <string name="danau_toba">
+        Danau Toba adalah danau vulkanik terbesar di Indonesia yang memiliki panorama alam menakjubkan, udara sejuk, dan Pulau Samosir yang kaya akan budaya Batak.
+
+        Lokasi:
+        Provinsi Sumatera Utara, Indonesia.
+    </string>
+    <string name="borobudur">
+        Candi Borobudur adalah candi Buddha terbesar di dunia yang terkenal dengan relief sejarah dan arsitektur megah. Tempat ini juga menjadi salah satu warisan budaya dunia UNESCO.
+
+        Lokasi:
+        Kabupaten Magelang, Provinsi Jawa Tengah, Indonesia.
+    </string>
 </resources>
